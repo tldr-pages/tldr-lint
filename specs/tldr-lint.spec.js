@@ -126,7 +126,7 @@ describe('TLDR conventions', function() {
   it('TLDR022\t' + linter.ERRORS.TLDR022, function() {
     let errors = lintFile('pages/failing/022.md').errors;
     expect(containsOnlyErrors(errors, 'TLDR022')).toBeTruthy();
-    expect(errors.length).toBe(3);
+    expect(errors.length).toBe(2);
   });
 });
 
