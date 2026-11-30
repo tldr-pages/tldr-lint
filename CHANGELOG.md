@@ -5,6 +5,12 @@ All notable changes to this project will be documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com).
 
+## [Unreleased](https://github.com/tldr-pages/tldr-lint/compare/v0.0.24...HEAD)
+
+### Fixed
+
+- Fix TLDR104 false positive on infinitives ending in `s` such as `alias` and `focus` ([#563](https://github.com/tldr-pages/tldr-lint/pull/563))
+
 ## [v0.0.24 - 2026-11-30](https://github.com/tldr-pages/tldr-lint/compare/v0.0.23...v0.0.24)
 
 ### Changed
