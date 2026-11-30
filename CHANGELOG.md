@@ -5,6 +5,12 @@ All notable changes to this project will be documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com).
 
+## [v0.0.24 - 2026-11-30](https://github.com/tldr-pages/tldr-lint/compare/v0.0.23...v0.0.24)
+
+### Changed
+
+- Allow apostrophe (`'`) in page title ([#560](https://github.com/tldr-pages/tldr-lint/pull/560))
+
 ## [v0.0.23 - 2026-09-22](https://github.com/tldr-pages/tldr-lint/compare/v0.0.22...v0.0.23)
 
 ### Added
