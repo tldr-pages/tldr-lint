@@ -203,7 +203,13 @@ describe('Common TLDR formatting errors', function() {
   it('TLDR112\t' + linter.ERRORS.TLDR112, function() {
     let errors = lintFile('pages/failing/112.md').errors;
     expect(containsOnlyErrors(errors, 'TLDR112')).toBeTruthy();
-    expect(errors.length).toBe(7);
+    expect(errors.length).toBe(8);
+  });
+
+  it('TLDR113\t' + linter.ERRORS.TLDR113, function() {
+    let errors = lintFile('pages.es/failing/113.md').errors;
+    expect(containsOnlyErrors(errors, 'TLDR113')).toBeTruthy();
+    expect(errors.length).toBe(2);
   });
 });
 
@@ -257,6 +263,11 @@ describe('TLDR pages that are simply correct', function() {
 
   it('Example descriptions with infinitives that happen to end in s', function() {
     let errors = lintFile('pages/passing/infinitive-exceptions.md').errors;
+    expect(errors.length).toBe(0);
+  });
+
+  it('Spanish file is fully translated', function() {
+    let errors = lintFile('pages.es/passing/cat.md').errors;
     expect(errors.length).toBe(0);
   });
 });
