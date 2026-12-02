@@ -60,5 +60,8 @@
   },
   "files": [
     "lib/"
-  ]
+  ],
+  "overrides": {
+    "minimatch": "^11.0.10"
+  }
 }
