@@ -5,6 +5,12 @@ All notable changes to this project will be documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com).
 
+## [Unreleased](https://github.com/tldr-pages/tldr-lint/compare/v0.0.24...HEAD)
+
+### Added
+
+- Add TLDR022 to flag the Unicode hyphen (U+2010) and en dash (U+2013) characters ([#562](https://github.com/tldr-pages/tldr-lint/pull/562))
+
 ## [v0.0.24 - 2026-11-30](https://github.com/tldr-pages/tldr-lint/compare/v0.0.23...v0.0.24)
 
 ### Changed
