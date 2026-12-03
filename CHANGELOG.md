@@ -11,6 +11,10 @@ The format is based on [Keep a Changelog](https://keepachangelog.com).
 
 - Add TLDR022 to flag the Unicode hyphen (U+2010) and en dash (U+2013) characters ([#562](https://github.com/tldr-pages/tldr-lint/pull/562))
 
+### Fixed
+
+- Fix TLDR104 false positive on infinitives ending in `s` such as `alias` and `focus` ([#563](https://github.com/tldr-pages/tldr-lint/pull/563))
+
 ## [v0.0.24 - 2026-11-30](https://github.com/tldr-pages/tldr-lint/compare/v0.0.23...v0.0.24)
 
 ### Changed
