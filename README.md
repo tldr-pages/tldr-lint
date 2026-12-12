@@ -81,6 +81,7 @@ TLDR019     | Page should only include a maximum of 8 examples
 TLDR020     | Label for additional notes should be spelled exactly `Note:` (with a succeeding whitespace)
 TLDR021     | Command example should not begin or end in whitespace
 TLDR022     | Page should not contain the Unicode hyphen (U+2010) or en dash (U+2013) character; use an ASCII hyphen-minus (`-`) instead
+TLDR023     | Hyperlinks should be enclosed in angle brackets (`<...>`)
 TLDR101     | Command description probably not properly annotated
 TLDR102     | Example description probably not properly annotated
 TLDR103     | Command example is missing its closing backtick

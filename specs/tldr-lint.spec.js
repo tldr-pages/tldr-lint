@@ -128,6 +128,12 @@ describe('TLDR conventions', function() {
     expect(containsOnlyErrors(errors, 'TLDR022')).toBeTruthy();
     expect(errors.length).toBe(3);
   });
+
+  it('TLDR023\t' + linter.ERRORS.TLDR023, function() {
+    let errors = lintFile('pages/failing/023.md').errors;
+    expect(containsOnlyErrors(errors, 'TLDR023')).toBeTruthy();
+    expect(errors.length).toBe(2);
+  });
 });
 
 describe('Common TLDR formatting errors', function() {

@@ -10,6 +10,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com).
 ### Added
 
 - Add TLDR022 to flag the Unicode hyphen (U+2010) and en dash (U+2013) characters ([#562](https://github.com/tldr-pages/tldr-lint/pull/562))
+- Add TLDR023 to flag hyperlinks that are not enclosed in angle brackets ([#564](https://github.com/tldr-pages/tldr-lint/pull/564))
 
 ## [v0.0.24 - 2026-11-30](https://github.com/tldr-pages/tldr-lint/compare/v0.0.23...v0.0.24)
 
