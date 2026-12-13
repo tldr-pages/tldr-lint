@@ -267,6 +267,11 @@ describe('TLDR pages that are simply correct', function() {
     expect(errors.length).toBe(0);
   });
 
+  it('Example descriptions with infinitives that happen to end in s', function() {
+    let errors = lintFile('pages/passing/infinitive-exceptions.md').errors;
+    expect(errors.length).toBe(0);
+  });
+
   it('Spanish file is fully translated', function() {
     let errors = lintFile('pages.es/passing/cat.md').errors;
     expect(errors.length).toBe(0);
