@@ -167,6 +167,10 @@ space [ \t]
         });
       }
     }
+    // Check for hyperlinks that aren't enclosed in angle brackets
+    if (/https?:\/\/[^\s<>]+/.test(yytext.replace(/<https?:\/\/[^\s<>]+>/g, ''))) {
+      yy.error(yylloc, 'TLDR023');
+    }
     this.checkTrailingWhitespace(this.matches[3], yylloc);
     this.checkNewline(this.matches[4], yylloc);
     return 'DESCRIPTION_LINE';
@@ -214,6 +218,10 @@ space [ \t]
           description: 'Term `' + termMatch[1] + '` should be lowercase and wrapped in backticks (`' + term + '`)'
         });
       }
+    }
+    // Check for hyperlinks that aren't enclosed in angle brackets
+    if (/https?:\/\/[^\s<>]+/.test(yytext.replace(/<https?:\/\/[^\s<>]+>/g, ''))) {
+      yy.error(yylloc, 'TLDR023');
     }
     // Check if any sneaky spaces have been caught
     this.checkTrailingWhitespace(this.matches[3], yylloc);
