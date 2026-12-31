@@ -168,14 +168,8 @@ space [ \t]
       }
     }
     // Check for hyperlinks that aren't enclosed in angle brackets
-    var urlMatch = yytext.match(/https?:\/\/[^\s<>]+/);
-    if (urlMatch) {
-      var beforeUrl = yytext.substring(0, urlMatch.index);
-      var afterUrl = yytext.substring(urlMatch.index + urlMatch[0].length);
-      var urlBracketed = beforeUrl.endsWith('<') && afterUrl.startsWith('>');
-      if (!urlBracketed) {
-        yy.error(yylloc, 'TLDR023');
-      }
+    if (/https?:\/\/[^\s<>]+/.test(yytext.replace(/<https?:\/\/[^\s<>]+>/g, ''))) {
+      yy.error(yylloc, 'TLDR023');
     }
     this.checkTrailingWhitespace(this.matches[3], yylloc);
     this.checkNewline(this.matches[4], yylloc);
@@ -226,14 +220,8 @@ space [ \t]
       }
     }
     // Check for hyperlinks that aren't enclosed in angle brackets
-    var urlMatch = yytext.match(/https?:\/\/[^\s<>]+/);
-    if (urlMatch) {
-      var beforeUrl = yytext.substring(0, urlMatch.index);
-      var afterUrl = yytext.substring(urlMatch.index + urlMatch[0].length);
-      var urlBracketed = beforeUrl.endsWith('<') && afterUrl.startsWith('>');
-      if (!urlBracketed) {
-        yy.error(yylloc, 'TLDR023');
-      }
+    if (/https?:\/\/[^\s<>]+/.test(yytext.replace(/<https?:\/\/[^\s<>]+>/g, ''))) {
+      yy.error(yylloc, 'TLDR023');
     }
     // Check if any sneaky spaces have been caught
     this.checkTrailingWhitespace(this.matches[3], yylloc);
